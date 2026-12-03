@@ -1,9 +1,9 @@
 {
   "downSeenAt": null,
-  "lastRunAt": 1796247318463,
-  "lastAgeMin": 0.8,
+  "lastRunAt": 1796331938995,
+  "lastAgeMin": 0.5,
   "alertedAt": null,
   "auditSeen": true,
-  "lastGapEnd": 1795703469107,
-  "lastDrillExcusedAt": 1795724924094
+  "lastGapEnd": 1796308332767,
+  "lastDrillExcusedAt": 1796331938995
 }
